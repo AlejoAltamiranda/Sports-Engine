@@ -48,26 +48,6 @@
     "hora_utc": "2026-09-21T23:00:00Z",
     "hora_fin_utc": "2026-09-22T02:00:00Z",
     "liga": "NHL",
-    "equipos": "montreal canadiens vs ottawa senators",
-    "logo": "img/nhl.png",
-    "sport": "nhl",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18hd.su/vivo/canal.php?stream=disney12",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Stream",
-        "url": "https://istreameast.cx/links/montreal-canadiens-vs-ottawa-senators-2591458",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-09-21T23:00:00Z",
-    "hora_fin_utc": "2026-09-22T02:00:00Z",
-    "liga": "NHL",
     "equipos": "philadelphia flyers vs washington capitals",
     "logo": "img/nhl.png",
     "sport": "nhl",
@@ -120,6 +100,21 @@
       {
         "nombre": "Stream",
         "url": "https://istreameast.cx/links/new-jersey-devils-vs-new-york-rangers-2591457",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-09-21T23:00:00Z",
+    "hora_fin_utc": "2026-09-22T02:00:00Z",
+    "liga": "NHL",
+    "equipos": "montreal canadiens vs ottawa senators",
+    "logo": "img/nhl.png",
+    "sport": "nhl",
+    "canales": [
+      {
+        "nombre": "Stream",
+        "url": "https://istreameast.cx/links/montreal-canadiens-vs-ottawa-senators-2591458",
         "calidad": "HD"
       }
     ]
@@ -915,256 +910,6 @@
       {
         "nombre": "Stream",
         "url": "https://istreameast.cx/links/toronto-maple-leafs-vs-ottawa-senators-2603163",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-06T23:00:00Z",
-    "hora_fin_utc": "2026-12-07T02:15:00Z",
-    "liga": "NBA",
-    "equipos": "New York Knicks vs Washington Wizards",
-    "logo": "img/nba.png",
-    "sport": "nba",
-    "canales": [
-      {
-        "nombre": "NBA 04",
-        "url": "https://la18hd.su/vivo/canal.php?stream=nba04",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-06T23:30:00Z",
-    "hora_fin_utc": "2026-12-07T01:50:00Z",
-    "liga": "Primera B",
-    "equipos": "antofagasta vs san marcos de arica",
-    "logo": "img/default.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "MAX 04",
-        "url": "https://la18hd.su/vivo/canal.php?stream=max4",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-06T23:30:00Z",
-    "hora_fin_utc": "2026-12-07T01:50:00Z",
-    "liga": "Liga Betplay",
-    "equipos": "Atlético Nacional vs Independiente Medellín",
-    "logo": "img/col.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "Win Sports +",
-        "url": "https://la18hd.su/vivo/canal.php?stream=winsportsplus",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Win Sports + | opc3",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/winplus.html",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-06T23:30:00Z",
-    "hora_fin_utc": "2026-12-07T01:50:00Z",
-    "liga": "Liga Betplay",
-    "equipos": "Independiente Santa Fe vs Once Caldas",
-    "logo": "img/col.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "Win Sports",
-        "url": "https://la18hd.su/vivo/canal.php?stream=winsports",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-07T00:00:00Z",
-    "hora_fin_utc": "2026-12-07T02:20:00Z",
-    "liga": "CONCACAF Central American Cup",
-    "equipos": "cs cartagines vs ld alajuelense",
-    "logo": "img/default.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18hd.su/vivo/canal.php?stream=disney11",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-07T00:00:00Z",
-    "hora_fin_utc": "2026-12-07T03:15:00Z",
-    "liga": "NBA",
-    "equipos": "LA Clippers vs Minnesota Timberwolves",
-    "logo": "img/nba.png",
-    "sport": "nba",
-    "canales": [
-      {
-        "nombre": "NBA 05",
-        "url": "https://la18hd.su/vivo/canal.php?stream=nba05",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-07T00:00:00Z",
-    "hora_fin_utc": "2026-12-07T03:15:00Z",
-    "liga": "NBA",
-    "equipos": "LA Lakers vs Oklahoma City Thunder",
-    "logo": "img/nba.png",
-    "sport": "nba",
-    "canales": [
-      {
-        "nombre": "NBA 06",
-        "url": "https://la18hd.su/vivo/canales.php?stream=nba06",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-07T00:00:00Z",
-    "hora_fin_utc": "2026-12-07T03:00:00Z",
-    "liga": "NHL",
-    "equipos": "chicago blackhawks vs edmonton oilers",
-    "logo": "img/nhl.png",
-    "sport": "nhl",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18hd.su/vivo/canal.php?stream=disney13",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-07T01:00:00Z",
-    "hora_fin_utc": "2026-12-07T03:20:00Z",
-    "liga": "Liga Profesional",
-    "equipos": "Boca Juniors vs Rosario Central",
-    "logo": "img/ar.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "ESPN",
-        "url": "https://la18hd.su/vivo/canal.php?stream=espn",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Premium",
-        "url": "https://la18hd.su/vivo/canal.php?stream=espnpremium",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18hd.su/vivo/canal.php?stream=disney16",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Premium Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnpremium2.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN3 MX",
-        "url": "https://la18hd.su/vivo/canal.php?stream=espn3mx",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "FOX Deportes",
-        "url": "https://la18hd.su/vivo/canal.php?stream=foxdeportes",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-07T01:00:00Z",
-    "hora_fin_utc": "2026-12-07T04:00:00Z",
-    "liga": "NHL",
-    "equipos": "anaheim ducks vs winnipeg jets",
-    "logo": "img/nhl.png",
-    "sport": "nhl",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18hd.su/vivo/canal.php?stream=disney14",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-07T01:00:00Z",
-    "hora_fin_utc": "2026-12-07T04:00:00Z",
-    "liga": "NHL",
-    "equipos": "seattle kraken vs buffalo sabres",
-    "logo": "img/nhl.png",
-    "sport": "nhl",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18hd.su/vivo/canal.php?stream=disney15",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-07T01:20:00Z",
-    "hora_fin_utc": "2026-12-07T04:35:00Z",
-    "liga": "NFL",
-    "equipos": "pittsburgh steelers vs houston texans",
-    "logo": "img/nfl.png",
-    "sport": "nfl",
-    "canales": [
-      {
-        "nombre": "ESPN MX",
-        "url": "https://la18hd.su/vivo/canal.php?stream=espnmx",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN2",
-        "url": "https://la18hd.su/vivo/canal.php?stream=espn2",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-07T02:00:00Z",
-    "hora_fin_utc": "2026-12-07T05:15:00Z",
-    "liga": "NBA",
-    "equipos": "Denver Nuggets vs Sacramento Kings",
-    "logo": "img/nba.png",
-    "sport": "nba",
-    "canales": [
-      {
-        "nombre": "NBA 07",
-        "url": "https://la18hd.su/vivo/canales.php?stream=nba07",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-07T02:07:00Z",
-    "hora_fin_utc": "2026-12-07T04:27:00Z",
-    "liga": "Liga MX",
-    "equipos": "Chivas Guadalajara vs Monterrey",
-    "logo": "img/mx.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "Telemundo",
-        "url": "https://la18hd.su/vivo/canal.php?stream=telemundo",
         "calidad": "HD"
       }
     ]
