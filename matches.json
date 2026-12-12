@@ -913,5 +913,20 @@
         "calidad": "HD"
       }
     ]
+  },
+  {
+    "hora_utc": "2026-12-12T03:00:00Z",
+    "hora_fin_utc": "2026-12-12T06:00:00Z",
+    "liga": "NHL",
+    "equipos": "san jose sharks vs los angeles kings",
+    "logo": "img/nhl.png",
+    "sport": "nhl",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney14",
+        "calidad": "HD"
+      }
+    ]
   }
 ]
