@@ -915,31 +915,271 @@
     ]
   },
   {
-    "hora_utc": "2026-12-13T23:00:00Z",
-    "hora_fin_utc": "2026-12-14T02:00:00Z",
-    "liga": "NHL",
-    "equipos": "new york rangers vs columbus blue jackets",
-    "logo": "img/nhl.png",
-    "sport": "nhl",
+    "hora_utc": "2026-12-14T17:00:00Z",
+    "hora_fin_utc": "2026-12-14T19:20:00Z",
+    "liga": "Süper Lig",
+    "equipos": "Beşiktaş vs Gaziantep FK",
+    "logo": "img/tr.png",
+    "sport": "football",
     "canales": [
       {
+        "nombre": "ESPN7",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn7",
+        "calidad": "HD"
+      },
+      {
         "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney40",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney1",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN7 Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn7tv.html",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "BeIN Sports Ñ",
+        "url": "https://la18tv.su/vivo/canal.php?stream=beinsportes",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Fox Sports 2",
+        "url": "https://la18tv.su/vivo/canal.php?stream=foxsports2",
         "calidad": "HD"
       }
     ]
   },
   {
-    "hora_utc": "2026-12-13T23:30:00Z",
-    "hora_fin_utc": "2026-12-14T01:50:00Z",
-    "liga": "Primera B",
-    "equipos": "antofagasta vs Atlético de San Luis",
+    "hora_utc": "2026-12-14T17:30:00Z",
+    "hora_fin_utc": "2026-12-14T19:50:00Z",
+    "liga": "Serie A",
+    "equipos": "Atalanta vs genova",
+    "logo": "img/it.png",
+    "sport": "football",
+    "canales": [
+      {
+        "nombre": "ESPN5",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn5",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney2",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN5 Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN2 MX",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Universo",
+        "url": "https://la18tv.su/vivo/canal.php?stream=universo",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-14T19:00:00Z",
+    "hora_fin_utc": "2026-12-14T22:00:00Z",
+    "liga": "NHL",
+    "equipos": "ottawa senators vs buffalo sabres",
+    "logo": "img/nhl.png",
+    "sport": "nhl",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney3",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-14T19:00:00Z",
+    "hora_fin_utc": "2026-12-14T21:20:00Z",
+    "liga": "Eerste Divisie",
+    "equipos": "emmen vs helmond sport",
     "logo": "img/default.png",
     "sport": "football",
     "canales": [
       {
-        "nombre": "MAX 02",
-        "url": "https://la18tv.su/vivo/canal.php?stream=max2",
+        "nombre": "ESPN2 NL",
+        "url": "https://la18tv.su/vivo/canales.php?stream=espn2_nl",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-14T19:00:00Z",
+    "hora_fin_utc": "2026-12-14T21:20:00Z",
+    "liga": "Eerste Divisie",
+    "equipos": "fc eindhoven vs FC Volendam",
+    "logo": "img/default.png",
+    "sport": "football",
+    "canales": [
+      {
+        "nombre": "ESPN1 NL",
+        "url": "https://la18tv.su/vivo/canales.php?stream=espn1_nl",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-14T19:30:00Z",
+    "hora_fin_utc": "2026-12-14T21:50:00Z",
+    "liga": "Segunda División",
+    "equipos": "eldense vs fc andorra",
+    "logo": "img/default.png",
+    "sport": "football",
+    "canales": [
+      {
+        "nombre": "LaLiga TV Hypermotion ",
+        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion1",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-14T19:45:00Z",
+    "hora_fin_utc": "2026-12-14T22:05:00Z",
+    "liga": "Serie A",
+    "equipos": "Juventus vs monza",
+    "logo": "img/it.png",
+    "sport": "football",
+    "canales": [
+      {
+        "nombre": "ESPN5",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn5",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney4",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN5 Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-14T20:00:00Z",
+    "hora_fin_utc": "2026-12-14T22:20:00Z",
+    "liga": "LaLiga",
+    "equipos": "Celta de Vigo vs Espanyol",
+    "logo": "img/es.png",
+    "sport": "football",
+    "canales": [
+      {
+        "nombre": "Dsports AR",
+        "url": "https://la18tv.su/vivo/canales.php?stream=dsportsar",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Dsports | OP2",
+        "url": "https://la18tv.su/vivo/canal.php?stream=dsports_op2",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Dsports Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsportstv.html",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Dsports",
+        "url": "https://la18tv.su/vivo/canal.php?stream=dsports",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN Deportes",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espndeportes",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-14T20:00:00Z",
+    "hora_fin_utc": "2026-12-14T22:20:00Z",
+    "liga": "Premier League",
+    "equipos": "Hull City vs Tottenham Hotspur",
+    "logo": "img/en.png",
+    "sport": "football",
+    "canales": [
+      {
+        "nombre": "ESPN",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney5",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Universo",
+        "url": "https://la18tv.su/vivo/canal.php?stream=universo",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-14T20:15:00Z",
+    "hora_fin_utc": "2026-12-14T22:35:00Z",
+    "liga": "Primeira Liga",
+    "equipos": "SL Benfica vs sporting de braga",
+    "logo": "img/pt.png",
+    "sport": "football",
+    "canales": [
+      {
+        "nombre": "Dsports 2",
+        "url": "https://la18tv.su/vivo/canal.php?stream=dsports2",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Dsports 2 | OP2",
+        "url": "https://la18tv.su/vivo/canal.php?stream=dsports2_op2",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Dsports 2 Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsports2.html",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "BeIN Sports Ñ",
+        "url": "https://la18tv.su/vivo/canal.php?stream=beinsportes",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Claro Sports HD",
+        "url": "https://fubolazo.com/drm/clarosports1.php",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-14T23:00:00Z",
+    "hora_fin_utc": "2026-12-15T01:20:00Z",
+    "liga": "Primera División de Chile",
+    "equipos": "everton de vina del mar vs Universidad Católica",
+    "logo": "img/bo.png",
+    "sport": "football",
+    "canales": [
+      {
+        "nombre": "MAX 01",
+        "url": "https://la18tv.su/vivo/canal.php?stream=max1",
         "calidad": "HD"
       },
       {
@@ -955,115 +1195,80 @@
     ]
   },
   {
-    "hora_utc": "2026-12-13T23:30:00Z",
-    "hora_fin_utc": "2026-12-14T01:50:00Z",
-    "liga": "Liga Betplay",
-    "equipos": "Atlético Bucaramanga vs Independiente Santa Fe",
-    "logo": "img/col.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "Win Sports +",
-        "url": "https://la18tv.su/vivo/canal.php?stream=winsportsplus",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "FOX Deportes",
-        "url": "https://la18tv.su/vivo/canal.php?stream=foxdeportes",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Win Sports + | opc3",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/winplus.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "FOX Deportes | Móvil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/foxdeportestv.html",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-14T00:00:00Z",
-    "hora_fin_utc": "2026-12-14T03:15:00Z",
+    "hora_utc": "2026-12-15T00:00:00Z",
+    "hora_fin_utc": "2026-12-15T03:15:00Z",
     "liga": "NBA",
-    "equipos": "LA Clippers vs San Antonio Spurs",
+    "equipos": "Charlotte Hornets vs Toronto Raptors",
     "logo": "img/nba.png",
     "sport": "nba",
     "canales": [
       {
-        "nombre": "NBA 05",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba05",
+        "nombre": "NBA 03",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba03",
         "calidad": "HD"
       }
     ]
   },
   {
-    "hora_utc": "2026-12-14T00:00:00Z",
-    "hora_fin_utc": "2026-12-14T03:00:00Z",
-    "liga": "NHL",
-    "equipos": "toronto maple leafs vs anaheim ducks",
-    "logo": "img/nhl.png",
-    "sport": "nhl",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney36",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-14T01:00:00Z",
-    "hora_fin_utc": "2026-12-14T04:00:00Z",
-    "liga": "NHL",
-    "equipos": "st louis blues vs tampa bay lightning",
-    "logo": "img/nhl.png",
-    "sport": "nhl",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney37",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-14T01:20:00Z",
-    "hora_fin_utc": "2026-12-14T04:35:00Z",
-    "liga": "NFL",
-    "equipos": "green bay packers vs buffalo bills",
-    "logo": "img/nfl.png",
-    "sport": "nfl",
-    "canales": [
-      {
-        "nombre": "ESPN2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn2",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney38",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN2 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn2tv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espnmx",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-14T02:00:00Z",
-    "hora_fin_utc": "2026-12-14T05:15:00Z",
+    "hora_utc": "2026-12-15T00:00:00Z",
+    "hora_fin_utc": "2026-12-15T03:15:00Z",
     "liga": "NBA",
-    "equipos": "New Orleans Pelicans vs Sacramento Kings",
+    "equipos": "Brooklyn Nets vs Detroit Pistons",
+    "logo": "img/nba.png",
+    "sport": "nba",
+    "canales": [
+      {
+        "nombre": "NBA 01",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba01",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-15T00:00:00Z",
+    "hora_fin_utc": "2026-12-15T03:15:00Z",
+    "liga": "NBA",
+    "equipos": "Orlando Magic vs Philadelphia 76ers",
+    "logo": "img/nba.png",
+    "sport": "nba",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney6",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "NBA 02",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba02",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN2 MX",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-15T00:30:00Z",
+    "hora_fin_utc": "2026-12-15T03:45:00Z",
+    "liga": "NBA",
+    "equipos": "Boston Celtics vs Washington Wizards",
+    "logo": "img/nba.png",
+    "sport": "nba",
+    "canales": [
+      {
+        "nombre": "NBA 04",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba04",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-15T01:00:00Z",
+    "hora_fin_utc": "2026-12-15T04:15:00Z",
+    "liga": "NBA",
+    "equipos": "Chicago Bulls vs Miami Heat",
     "logo": "img/nba.png",
     "sport": "nba",
     "canales": [
@@ -1075,31 +1280,146 @@
     ]
   },
   {
-    "hora_utc": "2026-12-14T02:07:00Z",
-    "hora_fin_utc": "2026-12-14T04:27:00Z",
-    "liga": "Liga MX",
-    "equipos": "Chivas Guadalajara vs Cruz Azul",
-    "logo": "img/mx.png",
-    "sport": "football",
+    "hora_utc": "2026-12-15T01:00:00Z",
+    "hora_fin_utc": "2026-12-15T04:15:00Z",
+    "liga": "NBA",
+    "equipos": "Dallas Mavericks vs Milwaukee Bucks",
+    "logo": "img/nba.png",
+    "sport": "nba",
     "canales": [
       {
-        "nombre": "Telemundo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=telemundo",
+        "nombre": "NBA 07",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba07",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-15T01:00:00Z",
+    "hora_fin_utc": "2026-12-15T04:15:00Z",
+    "liga": "NBA",
+    "equipos": "Golden State Warriors vs Memphis Grizzlies",
+    "logo": "img/nba.png",
+    "sport": "nba",
+    "canales": [
+      {
+        "nombre": "NBA 05",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba05",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-15T01:15:00Z",
+    "hora_fin_utc": "2026-12-15T04:30:00Z",
+    "liga": "NFL",
+    "equipos": "jacksonville jaguars vs pittsburgh steelers",
+    "logo": "img/nfl.png",
+    "sport": "nfl",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney10",
         "calidad": "HD"
       },
       {
-        "nombre": "Amazon Prime",
-        "url": "https://la18tv.su/vivo/canal.php?stream=amazon_prime1",
+        "nombre": "ESPN MX",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espnmx",
         "calidad": "HD"
       },
       {
-        "nombre": "FOX Deportes",
-        "url": "https://la18tv.su/vivo/canal.php?stream=foxdeportes",
+        "nombre": "ESPN1 USA",
+        "url": "https://la18tv.su/vivo/canales.php?stream=espn_usa",
         "calidad": "HD"
       },
       {
-        "nombre": "FOX Deportes | Móvil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/foxdeportestv.html",
+        "nombre": "ESPN2",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn2",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN4 MX",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn4mx",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-15T01:30:00Z",
+    "hora_fin_utc": "2026-12-15T04:45:00Z",
+    "liga": "NBA",
+    "equipos": "Houston Rockets vs New York Knicks",
+    "logo": "img/nba.png",
+    "sport": "nba",
+    "canales": [
+      {
+        "nombre": "NBA 08",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba08",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-15T02:00:00Z",
+    "hora_fin_utc": "2026-12-15T05:15:00Z",
+    "liga": "NBA",
+    "equipos": "Atlanta Hawks vs Phoenix Suns",
+    "logo": "img/nba.png",
+    "sport": "nba",
+    "canales": [
+      {
+        "nombre": "NBA 09",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba09",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-15T02:00:00Z",
+    "hora_fin_utc": "2026-12-15T05:15:00Z",
+    "liga": "NBA",
+    "equipos": "Minnesota Timberwolves vs Utah Jazz",
+    "logo": "img/nba.png",
+    "sport": "nba",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney8",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "NBA 10",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba10",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-15T03:00:00Z",
+    "hora_fin_utc": "2026-12-15T06:15:00Z",
+    "liga": "NBA",
+    "equipos": "LA Lakers vs New Orleans Pelicans",
+    "logo": "img/nba.png",
+    "sport": "nba",
+    "canales": [
+      {
+        "nombre": "NBA 11",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba11",
+        "calidad": "HD"
+      }
+    ]
+  },
+  {
+    "hora_utc": "2026-12-15T03:00:00Z",
+    "hora_fin_utc": "2026-12-15T06:00:00Z",
+    "liga": "NHL",
+    "equipos": "san jose sharks vs vancouver canucks",
+    "logo": "img/nhl.png",
+    "sport": "nhl",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney9",
         "calidad": "HD"
       }
     ]
