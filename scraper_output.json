@@ -50,6 +50,27 @@
     "hora_utc": "2026-09-21T23:00:00Z",
     "logo": "img/nhl.png",
     "liga": "NHL",
+    "equipos": "new jersey devils vs new york rangers",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney13",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Stream",
+        "url": "https://istreameast.cx/links/new-jersey-devils-vs-new-york-rangers-2591457",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "New Jersey Devils vs New York Rangers"
+  },
+  {
+    "hora_utc": "2026-09-21T23:00:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
     "equipos": "philadelphia flyers vs washington capitals",
     "status": "1 hour from now",
     "canales": [
@@ -93,22 +114,6 @@
     ],
     "fuente": "github_all",
     "equipos_original": "Columbus Blue Jackets vs Detroit Red Wings"
-  },
-  {
-    "hora_utc": "2026-09-21T23:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
-    "equipos": "new jersey devils vs new york rangers",
-    "status": "1 hour from now",
-    "canales": [
-      {
-        "nombre": "Stream",
-        "url": "https://istreameast.cx/links/new-jersey-devils-vs-new-york-rangers-2591457",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "github_all",
-    "equipos_original": "New Jersey Devils vs New York Rangers"
   },
   {
     "hora_utc": "2026-09-21T23:00:00Z",
@@ -974,82 +979,68 @@
     "equipos_original": "Ottawa Senators vs Toronto Maple Leafs"
   },
   {
-    "hora_utc": "2026-12-14T17:00:00Z",
-    "logo": "img/tr.png",
-    "liga": "Süper Lig",
-    "equipos": "gaziantep fk vs beikta",
+    "hora_utc": "2026-12-15T14:50:00Z",
+    "logo": "img/sa.png",
+    "liga": "Pro League",
+    "equipos": "al-hazm vs al-qadisiyah fc",
     "status": "pronto",
     "canales": [
       {
-        "nombre": "ESPN7",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn7",
+        "nombre": "FOX Deportes",
+        "url": "https://la18tv.su/vivo/canal.php?stream=foxdeportes",
         "calidad": "HD"
       },
       {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney1",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN7 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn7tv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "BeIN Sports Ñ",
-        "url": "https://la18tv.su/vivo/canal.php?stream=beinsportes",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Fox Sports 2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=foxsports2",
+        "nombre": "FOX Deportes | Móvil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/foxdeportestv.html",
         "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "Gaziantep FK vs Beşiktaş"
+    "equipos_original": "Al-Hazm vs Al-Qadisiyah FC"
   },
   {
-    "hora_utc": "2026-12-14T17:30:00Z",
-    "logo": "img/it.png",
-    "liga": "Serie A",
-    "equipos": "atalanta vs genova",
+    "hora_utc": "2026-12-15T17:00:00Z",
+    "logo": "img/sa.png",
+    "liga": "Pro League",
+    "equipos": "al-ahli jeddah vs al-ettifaq",
     "status": "pronto",
     "canales": [
       {
-        "nombre": "ESPN5",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn5",
+        "nombre": "Fox Sports 2 USA",
+        "url": "https://la18tv.su/vivo/canal.php?stream=foxsports2_usa",
         "calidad": "HD"
       },
+      {
+        "nombre": "SporTV",
+        "url": "https://la18tv.su/vivo/canal.php?stream=sportv",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Al-Ahli Jeddah vs Al-Ettifaq"
+  },
+  {
+    "hora_utc": "2026-12-15T18:00:00Z",
+    "logo": "img/default.png",
+    "liga": "Copa del Rey",
+    "equipos": "europa fc vs malaga",
+    "status": "pronto",
+    "canales": [
       {
         "nombre": "Disney+",
         "url": "https://la18tv.su/vivo/canal.php?stream=disney2",
         "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN5 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN2 MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Universo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=universo",
-        "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "Atalanta vs Génova"
+    "equipos_original": "Europa Fc vs Malaga"
   },
   {
-    "hora_utc": "2026-12-14T19:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
-    "equipos": "ottawa senators vs buffalo sabres",
+    "hora_utc": "2026-12-15T18:00:00Z",
+    "logo": "img/default.png",
+    "liga": "Copa del Rey",
+    "equipos": "zamora vs real betis",
     "status": "pronto",
     "canales": [
       {
@@ -1059,66 +1050,86 @@
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "Ottawa Senators vs Buffalo Sabres"
+    "equipos_original": "Zamora vs Real Betis"
   },
   {
-    "hora_utc": "2026-12-14T19:00:00Z",
+    "hora_utc": "2026-12-15T20:00:00Z",
     "logo": "img/default.png",
-    "liga": "Eerste Divisie",
-    "equipos": "emmen vs helmond sport",
+    "liga": "Copa del Rey",
+    "equipos": "antequera vs villarreal",
     "status": "pronto",
     "canales": [
       {
-        "nombre": "ESPN2 NL",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn2_nl",
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney6",
         "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "Emmen vs Helmond Sport"
+    "equipos_original": "Antequera vs Villarreal"
   },
   {
-    "hora_utc": "2026-12-14T19:00:00Z",
+    "hora_utc": "2026-12-15T20:00:00Z",
     "logo": "img/default.png",
-    "liga": "Eerste Divisie",
-    "equipos": "fc volendam vs fc eindhoven",
+    "liga": "Copa del Rey",
+    "equipos": "fc cartagena vs sevilla",
     "status": "pronto",
     "canales": [
       {
-        "nombre": "ESPN1 NL",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn1_nl",
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney7",
         "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "FC Volendam vs FC Eindhoven"
+    "equipos_original": "FC Cartagena vs Sevilla"
   },
   {
-    "hora_utc": "2026-12-14T19:30:00Z",
+    "hora_utc": "2026-12-15T20:00:00Z",
     "logo": "img/default.png",
-    "liga": "Segunda División",
-    "equipos": "eldense vs fc andorra",
+    "liga": "Copa del Rey",
+    "equipos": "zaragoza vs barcelona",
     "status": "pronto",
     "canales": [
       {
-        "nombre": "LaLiga TV Hypermotion ",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion1",
+        "nombre": "LA1TV",
+        "url": "https://fubolazo.com/drm/la1tve.php",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN2",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn2",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney5",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN2 Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn2tv.html",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN Deportes",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espndeportes",
         "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "Eldense vs FC Andorra"
+    "equipos_original": "Zaragoza vs Barcelona"
   },
   {
-    "hora_utc": "2026-12-14T19:45:00Z",
-    "logo": "img/it.png",
-    "liga": "Serie A",
-    "equipos": "juventus vs monza",
+    "hora_utc": "2026-12-15T20:00:00Z",
+    "logo": "img/default.png",
+    "liga": "League Cup",
+    "equipos": "manchester city vs bradford",
     "status": "pronto",
     "canales": [
       {
-        "nombre": "ESPN5",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn5",
+        "nombre": "ESPN",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn",
         "calidad": "HD"
       },
       {
@@ -1127,19 +1138,24 @@
         "calidad": "HD"
       },
       {
-        "nombre": "ESPN5 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
+        "nombre": "ESPN Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN2 MX",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
         "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "Juventus vs Monza"
+    "equipos_original": "Manchester City vs Bradford"
   },
   {
-    "hora_utc": "2026-12-14T20:00:00Z",
-    "logo": "img/es.png",
-    "liga": "LaLiga",
-    "equipos": "espanyol vs celta de vigo",
+    "hora_utc": "2026-12-15T20:00:00Z",
+    "logo": "img/default.png",
+    "liga": "Coppa Italia",
+    "equipos": "bologna vs palermo",
     "status": "pronto",
     "canales": [
       {
@@ -1161,341 +1177,48 @@
         "nombre": "Dsports",
         "url": "https://la18tv.su/vivo/canal.php?stream=dsports",
         "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Deportes",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espndeportes",
-        "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "Espanyol vs Celta de Vigo"
+    "equipos_original": "Bologna vs Palermo"
   },
   {
-    "hora_utc": "2026-12-14T20:00:00Z",
-    "logo": "img/en.png",
-    "liga": "Premier League",
-    "equipos": "hull city vs tottenham",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney5",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Universo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=universo",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Hull City vs Tottenham"
-  },
-  {
-    "hora_utc": "2026-12-14T20:15:00Z",
-    "logo": "img/pt.png",
-    "liga": "Primeira Liga",
-    "equipos": "benfica vs sporting de braga",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Dsports 2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=dsports2",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports 2 | OP2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=dsports2_op2",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports 2 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsports2.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "BeIN Sports Ñ",
-        "url": "https://la18tv.su/vivo/canal.php?stream=beinsportes",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Claro Sports HD",
-        "url": "https://fubolazo.com/drm/clarosports1.php",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Benfica vs Sporting de Braga"
-  },
-  {
-    "hora_utc": "2026-12-14T23:00:00Z",
-    "logo": "img/bo.png",
-    "liga": "Primera División de Chile",
-    "equipos": "universidad catolica vs everton de vina del mar",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "MAX 01",
-        "url": "https://la18tv.su/vivo/canal.php?stream=max1",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "TNT Sports Premiun CL",
-        "url": "https://la18tv.su/vivo/canal.php?stream=tntsportschile",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "TNT Sports Premium CL Movil",
-        "url": "https://www.tarjetarojita.xyz/sw3.html?get=https://www.tarjetarojita.xyz/repro/tntchile.html",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Universidad Católica vs Everton de Viña del Mar"
-  },
-  {
-    "hora_utc": "2026-12-15T00:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "charlotte hornets vs toronto raptors",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 03",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba03",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Charlotte Hornets vs Toronto Raptors"
-  },
-  {
-    "hora_utc": "2026-12-15T00:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "detroit pistons vs brooklyn nets",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 01",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba01",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Detroit Pistons vs Brooklyn Nets"
-  },
-  {
-    "hora_utc": "2026-12-15T00:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "orlando magic vs philadelphia 76ers",
+    "hora_utc": "2026-12-16T00:00:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "pittsburgh penguins vs tampa bay lightning",
     "status": "pronto",
     "canales": [
       {
         "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney6",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "NBA 02",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba02",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN2 MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney11",
         "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "Orlando Magic vs Philadelphia 76ers"
+    "equipos_original": "Pittsburgh Penguins vs Tampa Bay Lightning"
   },
   {
-    "hora_utc": "2026-12-15T00:30:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "boston celtics vs washington wizards",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 04",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba04",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Boston Celtics vs Washington Wizards"
-  },
-  {
-    "hora_utc": "2026-12-15T01:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "chicago bulls vs miami heat",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 06",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba06",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Chicago Bulls vs Miami Heat"
-  },
-  {
-    "hora_utc": "2026-12-15T01:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "dallas mavericks vs milwaukee bucks",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 07",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba07",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Dallas Mavericks vs Milwaukee Bucks"
-  },
-  {
-    "hora_utc": "2026-12-15T01:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "memphis grizzlies vs golden state warriors",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 05",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba05",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Memphis Grizzlies vs Golden State Warriors"
-  },
-  {
-    "hora_utc": "2026-12-15T01:15:00Z",
-    "logo": "img/nfl.png",
-    "liga": "NFL",
-    "equipos": "jacksonville jaguars vs pittsburgh steelers",
+    "hora_utc": "2026-12-16T00:00:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "columbus blue jackets vs carolina hurricanes",
     "status": "pronto",
     "canales": [
       {
         "nombre": "Disney+",
         "url": "https://la18tv.su/vivo/canal.php?stream=disney10",
         "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espnmx",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN1 USA",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn_usa",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn2",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN4 MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn4mx",
-        "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "Jacksonville Jaguars vs Pittsburgh Steelers"
+    "equipos_original": "Columbus Blue Jackets vs Carolina Hurricanes"
   },
   {
-    "hora_utc": "2026-12-15T01:30:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "houston rockets vs new york knicks",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 08",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba08",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Houston Rockets vs New York Knicks"
-  },
-  {
-    "hora_utc": "2026-12-15T02:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "phoenix suns vs atlanta hawks",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 09",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba09",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Phoenix Suns vs Atlanta Hawks"
-  },
-  {
-    "hora_utc": "2026-12-15T02:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "utah jazz vs minnesota timberwolves",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney8",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "NBA 10",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba10",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Utah Jazz vs Minnesota Timberwolves"
-  },
-  {
-    "hora_utc": "2026-12-15T03:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "los angeles lakers vs new orleans pelicans",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 11",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba11",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Los Angeles Lakers vs New Orleans Pelicans"
-  },
-  {
-    "hora_utc": "2026-12-15T03:00:00Z",
+    "hora_utc": "2026-12-16T00:00:00Z",
     "logo": "img/nhl.png",
     "liga": "NHL",
-    "equipos": "san jose sharks vs vancouver canucks",
+    "equipos": "buffalo sabres vs calgary flames",
     "status": "pronto",
     "canales": [
       {
@@ -1505,6 +1228,166 @@
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "San Jose Sharks vs Vancouver Canucks"
+    "equipos_original": "Buffalo Sabres vs Calgary Flames"
+  },
+  {
+    "hora_utc": "2026-12-16T00:00:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "boston bruins vs florida panthers",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney12",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Boston Bruins vs Florida Panthers"
+  },
+  {
+    "hora_utc": "2026-12-16T00:30:00Z",
+    "logo": "img/col.png",
+    "liga": "Liga Betplay",
+    "equipos": "america de cali vs once caldas",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "Win Play",
+        "url": "https://la18tv.su/vivo/canales.php?stream=winplus",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "América de Cali vs Once Caldas"
+  },
+  {
+    "hora_utc": "2026-12-16T00:30:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "detroit red wings vs los angeles kings",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney14",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Detroit Red Wings vs Los Angeles Kings"
+  },
+  {
+    "hora_utc": "2026-12-16T01:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "cleveland cavaliers vs san antonio spurs",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 01",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba01",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Cleveland Cavaliers vs San Antonio Spurs"
+  },
+  {
+    "hora_utc": "2026-12-16T01:00:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "minnesota wild vs toronto maple leafs",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney16",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Minnesota Wild vs Toronto Maple Leafs"
+  },
+  {
+    "hora_utc": "2026-12-16T01:00:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "nashville predators vs seattle kraken",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney15",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Nashville Predators vs Seattle Kraken"
+  },
+  {
+    "hora_utc": "2026-12-16T01:00:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "st louis blues vs winnipeg jets",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney17",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "St. Louis Blues vs Winnipeg Jets"
+  },
+  {
+    "hora_utc": "2026-12-16T02:00:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "utah mammoth vs new york islanders",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney18",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Utah Mammoth vs New York Islanders"
+  },
+  {
+    "hora_utc": "2026-12-16T02:30:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "dallas stars vs washington capitals",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney19",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Dallas Stars vs Washington Capitals"
+  },
+  {
+    "hora_utc": "2026-12-16T04:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "portland trail blazers vs denver nuggets",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 02",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba02",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Portland Trail Blazers vs Denver Nuggets"
   }
 ]
