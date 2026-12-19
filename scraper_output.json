@@ -974,226 +974,6 @@
     "equipos_original": "Ottawa Senators vs Toronto Maple Leafs"
   },
   {
-    "hora_utc": "2026-12-19T16:00:00Z",
-    "logo": "img/tr.png",
-    "liga": "Süper Lig",
-    "equipos": "galatasaray vs alanyaspor",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney18",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Galatasaray vs Alanyaspor"
-  },
-  {
-    "hora_utc": "2026-12-19T17:00:00Z",
-    "logo": "img/it.png",
-    "liga": "Serie A",
-    "equipos": "milan vs como",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn2",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney20",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN2 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn2tv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN2 MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Universo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=universo",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Milan vs Como"
-  },
-  {
-    "hora_utc": "2026-12-19T17:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
-    "equipos": "new jersey devils vs boston bruins",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney21",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "New Jersey Devils vs Boston Bruins"
-  },
-  {
-    "hora_utc": "2026-12-19T17:30:00Z",
-    "logo": "img/de.png",
-    "liga": "Bundesliga",
-    "equipos": "rb leipzig vs borussia dortmund",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney23",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Sky Sport Bundesliga 1",
-        "url": "https://la18tv.su/vivo/canales.php?stream=bundesliga1",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "RB Leipzig vs Borussia Dortmund"
-  },
-  {
-    "hora_utc": "2026-12-19T17:30:00Z",
-    "logo": "img/es.png",
-    "liga": "LaLiga",
-    "equipos": "osasuna vs villarreal",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Dsports AR",
-        "url": "https://la18tv.su/vivo/canales.php?stream=dsportsar",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports | OP2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=dsports_op2",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsportstv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports",
-        "url": "https://la18tv.su/vivo/canal.php?stream=dsports",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Deportes",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espndeportes",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Osasuna vs Villarreal"
-  },
-  {
-    "hora_utc": "2026-12-19T17:30:00Z",
-    "logo": "img/default.png",
-    "liga": "Segunda División",
-    "equipos": "real sociedad ii vs cordoba",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "LaLiga TV Hypermotion 2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion2",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Real Sociedad II vs Cordoba"
-  },
-  {
-    "hora_utc": "2026-12-19T17:30:00Z",
-    "logo": "img/default.png",
-    "liga": "Segunda División",
-    "equipos": "burgos vs girona",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "LaLiga TV Hypermotion ",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion1",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Burgos vs Girona"
-  },
-  {
-    "hora_utc": "2026-12-19T17:30:00Z",
-    "logo": "img/en.png",
-    "liga": "Premier League",
-    "equipos": "liverpool vs tottenham",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney24",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Telemundo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=telemundo",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Liverpool vs Tottenham"
-  },
-  {
-    "hora_utc": "2026-12-19T17:45:00Z",
-    "logo": "img/nl.png",
-    "liga": "Eredivisie",
-    "equipos": "fortuna sittard vs sparta rotterdam",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN1 NL",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn1_nl",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Fortuna Sittard vs Sparta Rotterdam"
-  },
-  {
-    "hora_utc": "2026-12-19T18:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
-    "equipos": "florida panthers vs calgary flames",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney25",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Florida Panthers vs Calgary Flames"
-  },
-  {
     "hora_utc": "2026-12-19T19:30:00Z",
     "logo": "img/de.png",
     "liga": "2. Bundesliga",
@@ -1257,6 +1037,27 @@
   },
   {
     "hora_utc": "2026-12-19T20:00:00Z",
+    "logo": "img/default.png",
+    "liga": "Segunda División",
+    "equipos": "almeria vs real valladolid",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "LaLiga TV Hypermotion ",
+        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion1",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "LaLiga TV Hypermotion 2",
+        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion2",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Almeria vs Real Valladolid"
+  },
+  {
+    "hora_utc": "2026-12-19T20:00:00Z",
     "logo": "img/es.png",
     "liga": "LaLiga",
     "equipos": "barcelona vs real sociedad",
@@ -1281,31 +1082,15 @@
         "nombre": "ESPN Deportes",
         "url": "https://la18tv.su/vivo/canal.php?stream=espndeportes",
         "calidad": "HD"
+      },
+      {
+        "nombre": "Cazé TV",
+        "url": "https://fubolazo.com/drm/cazetv1.php",
+        "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
     "equipos_original": "Barcelona vs Real Sociedad"
-  },
-  {
-    "hora_utc": "2026-12-19T20:00:00Z",
-    "logo": "img/default.png",
-    "liga": "Segunda División",
-    "equipos": "almeria vs real valladolid",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "LaLiga TV Hypermotion ",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion1",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "LaLiga TV Hypermotion 2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion2",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Almeria vs Real Valladolid"
   },
   {
     "hora_utc": "2026-12-19T20:00:00Z",
