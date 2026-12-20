@@ -556,27 +556,6 @@
     "hora_utc": "2026-09-22T23:00:00Z",
     "logo": "img/nhl.png",
     "liga": "NHL",
-    "equipos": "boston bruins vs philadelphia flyers",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney20",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Stream",
-        "url": "https://istreameast.cx/links/boston-bruins-vs-philadelphia-flyers-2498525",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Boston Bruins vs Philadelphia Flyers"
-  },
-  {
-    "hora_utc": "2026-09-22T23:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
     "equipos": "new york islanders vs new york rangers",
     "status": "pronto",
     "canales": [
@@ -593,6 +572,22 @@
     ],
     "fuente": "pltvhd",
     "equipos_original": "New York Islanders vs New York Rangers"
+  },
+  {
+    "hora_utc": "2026-09-22T23:00:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "boston bruins vs philadelphia flyers",
+    "status": "1 day from now",
+    "canales": [
+      {
+        "nombre": "Stream",
+        "url": "https://istreameast.cx/links/boston-bruins-vs-philadelphia-flyers-2498525",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "github_all",
+    "equipos_original": "Boston Bruins vs Philadelphia Flyers"
   },
   {
     "hora_utc": "2026-09-22T23:00:00Z",
@@ -984,370 +979,6 @@
     "equipos_original": "Ottawa Senators vs Toronto Maple Leafs"
   },
   {
-    "hora_utc": "2026-12-20T16:30:00Z",
-    "logo": "img/de.png",
-    "liga": "Bundesliga",
-    "equipos": "union berlin vs hoffenheim",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney17",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Universo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=universo",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Unión Berlín vs Hoffenheim"
-  },
-  {
-    "hora_utc": "2026-12-20T16:30:00Z",
-    "logo": "img/en.png",
-    "liga": "Premier League",
-    "equipos": "arsenal vs manchester united",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney34",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Telemundo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=telemundo",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Arsenal vs Manchester United"
-  },
-  {
-    "hora_utc": "2026-12-20T17:00:00Z",
-    "logo": "img/it.png",
-    "liga": "Serie A",
-    "equipos": "genova vs udinese",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney18",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN2 MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Génova vs Udinese"
-  },
-  {
-    "hora_utc": "2026-12-20T17:30:00Z",
-    "logo": "img/es.png",
-    "liga": "LaLiga",
-    "equipos": "alaves vs elche",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN3",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn3",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney19",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN3 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn3tv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Deportes",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espndeportes",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Alavés vs Elche"
-  },
-  {
-    "hora_utc": "2026-12-20T17:30:00Z",
-    "logo": "img/es.png",
-    "liga": "LaLiga",
-    "equipos": "getafe vs levante",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Dsports HD",
-        "url": "https://fubolazo.com/drm/dsportshd.php",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports AR",
-        "url": "https://la18tv.su/vivo/canales.php?stream=dsportsar",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports | OP2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=dsports_op2",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsportstv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports",
-        "url": "https://la18tv.su/vivo/canal.php?stream=dsports",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Getafe vs Levante"
-  },
-  {
-    "hora_utc": "2026-12-20T17:30:00Z",
-    "logo": "img/default.png",
-    "liga": "Segunda División",
-    "equipos": "sporting gijon vs leganes",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "LaLiga TV Hypermotion ",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion1",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Sporting Gijon vs Leganés"
-  },
-  {
-    "hora_utc": "2026-12-20T17:30:00Z",
-    "logo": "img/default.png",
-    "liga": "Segunda División",
-    "equipos": "fc andorra vs cadiz",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "LaLiga TV Hypermotion 2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion2",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "FC Andorra vs Cadiz"
-  },
-  {
-    "hora_utc": "2026-12-20T18:00:00Z",
-    "logo": "img/nfl.png",
-    "liga": "NFL",
-    "equipos": "pittsburgh steelers vs baltimore ravens",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN7",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn7",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney21",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN7 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn7tv.html",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Pittsburgh Steelers vs Baltimore Ravens"
-  },
-  {
-    "hora_utc": "2026-12-20T18:00:00Z",
-    "logo": "img/nfl.png",
-    "liga": "NFL",
-    "equipos": "carolina panthers vs cincinnati bengals",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN5",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn5",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney22",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN5 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Carolina Panthers vs Cincinnati Bengals"
-  },
-  {
-    "hora_utc": "2026-12-20T18:30:00Z",
-    "logo": "img/de.png",
-    "liga": "Bundesliga",
-    "equipos": "fc schalke 04 vs borussia monchengladbach",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney24",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Universo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=universo",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "FC Schalke 04 vs Borussia Mönchengladbach"
-  },
-  {
-    "hora_utc": "2026-12-20T19:00:00Z",
-    "logo": "img/nl.png",
-    "liga": "Eredivisie",
-    "equipos": "psv eindhoven vs pec zwolle",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney27",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN3 MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn3mx",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN1 NL",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn1_nl",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "PSV Eindhoven vs PEC Zwolle"
-  },
-  {
-    "hora_utc": "2026-12-20T19:45:00Z",
-    "logo": "img/it.png",
-    "liga": "Serie A",
-    "equipos": "atalanta vs napoles",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN3",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn3",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN3 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn3tv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney28",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Telemundo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=telemundo",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "TNT 1 UK",
-        "url": "https://fubolazo.com/drm/tntsports1uk.php",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Atalanta vs Nápoles"
-  },
-  {
-    "hora_utc": "2026-12-20T20:00:00Z",
-    "logo": "img/es.png",
-    "liga": "LaLiga",
-    "equipos": "deportivo la coruna vs real madrid",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Dsports HD",
-        "url": "https://fubolazo.com/drm/dsportshd.php",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports AR",
-        "url": "https://la18tv.su/vivo/canales.php?stream=dsportsar",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports | OP2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=dsports_op2",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsportstv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Deportes",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espndeportes",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Dsports",
-        "url": "https://la18tv.su/vivo/canal.php?stream=dsports",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Deportivo La Coruna vs Real Madrid"
-  },
-  {
-    "hora_utc": "2026-12-20T20:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "brooklyn nets vs washington wizards",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 01",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba01",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Brooklyn Nets vs Washington Wizards"
-  },
-  {
     "hora_utc": "2026-12-20T20:30:00Z",
     "logo": "img/nba.png",
     "liga": "NBA",
@@ -1430,6 +1061,32 @@
     ],
     "fuente": "pltvhd",
     "equipos_original": "Los Angeles Rams vs Dallas Cowboys"
+  },
+  {
+    "hora_utc": "2026-12-20T22:00:00Z",
+    "logo": "🏆",
+    "liga": "Evento Deportivo",
+    "equipos": "amistoso de despedida de carlos tevez",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "ESPN",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney41",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Amistoso de despedida de Carlos Tevez"
   },
   {
     "hora_utc": "2026-12-20T22:00:00Z",
