@@ -915,151 +915,6 @@
     ]
   },
   {
-    "hora_utc": "2026-12-19T19:30:00Z",
-    "hora_fin_utc": "2026-12-19T21:50:00Z",
-    "liga": "2. Bundesliga",
-    "equipos": "1 fc magdeburg vs bochum",
-    "logo": "img/de.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney28",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Fox Sports",
-        "url": "https://la18tv.su/vivo/canal.php?stream=foxsports",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Sky Sport Bundesliga 2",
-        "url": "https://la18tv.su/vivo/canales.php?stream=bundesliga2",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-19T19:45:00Z",
-    "hora_fin_utc": "2026-12-19T22:05:00Z",
-    "liga": "Serie A",
-    "equipos": "AS Roma vs Juventus",
-    "logo": "img/it.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "ESPN3",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn3",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney29",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN3 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn3tv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN2 MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Telemundo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=telemundo",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-19T20:00:00Z",
-    "hora_fin_utc": "2026-12-19T22:20:00Z",
-    "liga": "Segunda División",
-    "equipos": "almeria vs real valladolid",
-    "logo": "img/default.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "LaLiga TV Hypermotion ",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion1",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "LaLiga TV Hypermotion 2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion2",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-19T20:00:00Z",
-    "hora_fin_utc": "2026-12-19T22:20:00Z",
-    "liga": "LaLiga",
-    "equipos": "Barcelona SC vs Real Sociedad",
-    "logo": "img/es.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "ESPN",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney30",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Deportes",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espndeportes",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Cazé TV",
-        "url": "https://fubolazo.com/drm/cazetv1.php",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-19T20:00:00Z",
-    "hora_fin_utc": "2026-12-19T22:20:00Z",
-    "liga": "Eredivisie",
-    "equipos": "FC Utrecht vs SC Heerenveen",
-    "logo": "img/nl.png",
-    "sport": "football",
-    "canales": [
-      {
-        "nombre": "ESPN1 NL",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn1_nl",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-19T20:30:00Z",
-    "hora_fin_utc": "2026-12-19T23:30:00Z",
-    "liga": "NHL",
-    "equipos": "edmonton oilers vs utah mammoth",
-    "logo": "img/nhl.png",
-    "sport": "nhl",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney31",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
     "hora_utc": "2026-12-19T22:00:00Z",
     "hora_fin_utc": "2026-12-20T01:15:00Z",
     "liga": "NFL",
@@ -1113,11 +968,6 @@
         "calidad": "HD"
       },
       {
-        "nombre": "ESPN5 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
-        "calidad": "HD"
-      },
-      {
         "nombre": "ESPN Premium",
         "url": "https://la18tv.su/vivo/canal.php?stream=espnpremium",
         "calidad": "HD"
@@ -1125,6 +975,11 @@
       {
         "nombre": "ESPN2 MX",
         "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN5 Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
         "calidad": "HD"
       }
     ]

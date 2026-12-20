@@ -974,157 +974,6 @@
     "equipos_original": "Ottawa Senators vs Toronto Maple Leafs"
   },
   {
-    "hora_utc": "2026-12-19T19:30:00Z",
-    "logo": "img/de.png",
-    "liga": "2. Bundesliga",
-    "equipos": "bochum vs 1 fc magdeburg",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney28",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Fox Sports",
-        "url": "https://la18tv.su/vivo/canal.php?stream=foxsports",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Sky Sport Bundesliga 2",
-        "url": "https://la18tv.su/vivo/canales.php?stream=bundesliga2",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Bochum vs 1. FC Magdeburg"
-  },
-  {
-    "hora_utc": "2026-12-19T19:45:00Z",
-    "logo": "img/it.png",
-    "liga": "Serie A",
-    "equipos": "roma vs juventus",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN3",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn3",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney29",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN3 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn3tv.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN2 MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Telemundo",
-        "url": "https://la18tv.su/vivo/canal.php?stream=telemundo",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Roma vs Juventus"
-  },
-  {
-    "hora_utc": "2026-12-19T20:00:00Z",
-    "logo": "img/default.png",
-    "liga": "Segunda División",
-    "equipos": "almeria vs real valladolid",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "LaLiga TV Hypermotion ",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion1",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "LaLiga TV Hypermotion 2",
-        "url": "https://la18tv.su/vivo/canal.php?stream=hypermotion2",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Almeria vs Real Valladolid"
-  },
-  {
-    "hora_utc": "2026-12-19T20:00:00Z",
-    "logo": "img/es.png",
-    "liga": "LaLiga",
-    "equipos": "barcelona vs real sociedad",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney30",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Deportes",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espndeportes",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Cazé TV",
-        "url": "https://fubolazo.com/drm/cazetv1.php",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Barcelona vs Real Sociedad"
-  },
-  {
-    "hora_utc": "2026-12-19T20:00:00Z",
-    "logo": "img/nl.png",
-    "liga": "Eredivisie",
-    "equipos": "utrecht vs heerenveen",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN1 NL",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn1_nl",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Utrecht vs Heerenveen"
-  },
-  {
-    "hora_utc": "2026-12-19T20:30:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
-    "equipos": "edmonton oilers vs utah mammoth",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney31",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Edmonton Oilers vs Utah Mammoth"
-  },
-  {
     "hora_utc": "2026-12-19T22:00:00Z",
     "logo": "img/nfl.png",
     "liga": "NFL",
@@ -1178,11 +1027,6 @@
         "calidad": "HD"
       },
       {
-        "nombre": "ESPN5 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
-        "calidad": "HD"
-      },
-      {
         "nombre": "ESPN Premium",
         "url": "https://la18tv.su/vivo/canal.php?stream=espnpremium",
         "calidad": "HD"
@@ -1190,6 +1034,11 @@
       {
         "nombre": "ESPN2 MX",
         "url": "https://la18tv.su/vivo/canal.php?stream=espn2mx",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN5 Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
         "calidad": "HD"
       }
     ],
