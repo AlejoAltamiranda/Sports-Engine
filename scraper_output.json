@@ -556,27 +556,6 @@
     "hora_utc": "2026-09-22T23:00:00Z",
     "logo": "img/nhl.png",
     "liga": "NHL",
-    "equipos": "new york islanders vs new york rangers",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney38",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Stream",
-        "url": "https://istreameast.cx/links/new-york-rangers-vs-new-york-islanders-2591462",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "New York Islanders vs New York Rangers"
-  },
-  {
-    "hora_utc": "2026-09-22T23:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
     "equipos": "boston bruins vs philadelphia flyers",
     "status": "1 day from now",
     "canales": [
@@ -604,6 +583,22 @@
     ],
     "fuente": "github_all",
     "equipos_original": "Detroit Red Wings vs Pittsburgh Penguins"
+  },
+  {
+    "hora_utc": "2026-09-22T23:00:00Z",
+    "logo": "img/nhl.png",
+    "liga": "NHL",
+    "equipos": "new york islanders vs new york rangers",
+    "status": "1 day from now",
+    "canales": [
+      {
+        "nombre": "Stream",
+        "url": "https://istreameast.cx/links/new-york-rangers-vs-new-york-islanders-2591462",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "github_all",
+    "equipos_original": "New York Islanders vs New York Rangers"
   },
   {
     "hora_utc": "2026-09-22T23:00:00Z",
@@ -977,260 +972,6 @@
     ],
     "fuente": "github_all",
     "equipos_original": "Ottawa Senators vs Toronto Maple Leafs"
-  },
-  {
-    "hora_utc": "2026-12-20T20:30:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "toronto raptors vs houston rockets",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 02",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba02",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Toronto Raptors vs Houston Rockets"
-  },
-  {
-    "hora_utc": "2026-12-20T21:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "memphis grizzlies vs phoenix suns",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 03",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba03",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Memphis Grizzlies vs Phoenix Suns"
-  },
-  {
-    "hora_utc": "2026-12-20T21:05:00Z",
-    "logo": "img/nfl.png",
-    "liga": "NFL",
-    "equipos": "arizona cardinals vs new york jets",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN7",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn7",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney30",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN7 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn7tv.html",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Arizona Cardinals vs New York Jets"
-  },
-  {
-    "hora_utc": "2026-12-20T21:25:00Z",
-    "logo": "img/nfl.png",
-    "liga": "NFL",
-    "equipos": "los angeles rams vs dallas cowboys",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN5",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn5",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney29",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN5 Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Los Angeles Rams vs Dallas Cowboys"
-  },
-  {
-    "hora_utc": "2026-12-20T22:00:00Z",
-    "logo": "🏆",
-    "liga": "Evento Deportivo",
-    "equipos": "amistoso de despedida de carlos tevez",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "ESPN",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney41",
-        "calidad": "HD"
-      },
-      {
-        "nombre": "ESPN Movil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Amistoso de despedida de Carlos Tevez"
-  },
-  {
-    "hora_utc": "2026-12-20T22:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
-    "equipos": "detroit red wings vs tampa bay lightning",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney33",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Detroit Red Wings vs Tampa Bay Lightning"
-  },
-  {
-    "hora_utc": "2026-12-20T22:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
-    "equipos": "winnipeg jets vs dallas stars",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney32",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Winnipeg Jets vs Dallas Stars"
-  },
-  {
-    "hora_utc": "2026-12-20T23:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "cleveland cavaliers vs utah jazz",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 05",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba05",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Cleveland Cavaliers vs Utah Jazz"
-  },
-  {
-    "hora_utc": "2026-12-20T23:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "miami heat vs sacramento kings",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 04",
-        "url": "https://la18tv.su/vivo/canal.php?stream=nba04",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Miami Heat vs Sacramento Kings"
-  },
-  {
-    "hora_utc": "2026-12-20T23:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
-    "equipos": "buffalo sabres vs los angeles kings",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney35",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Buffalo Sabres vs Los Angeles Kings"
-  },
-  {
-    "hora_utc": "2026-12-21T00:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "atlanta hawks vs oklahoma city thunder",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 06",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba06",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Atlanta Hawks vs Oklahoma City Thunder"
-  },
-  {
-    "hora_utc": "2026-12-21T00:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "new orleans pelicans vs san antonio spurs",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 07",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba07",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "New Orleans Pelicans vs San Antonio Spurs"
-  },
-  {
-    "hora_utc": "2026-12-21T00:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
-    "equipos": "edmonton oilers vs anaheim ducks",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney37",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Edmonton Oilers vs Anaheim Ducks"
-  },
-  {
-    "hora_utc": "2026-12-21T00:00:00Z",
-    "logo": "img/nhl.png",
-    "liga": "NHL",
-    "equipos": "new jersey devils vs nashville predators",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "Disney+",
-        "url": "https://la18tv.su/vivo/canal.php?stream=disney36",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "New Jersey Devils vs Nashville Predators"
   },
   {
     "hora_utc": "2026-12-21T01:00:00Z",
