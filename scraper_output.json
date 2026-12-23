@@ -972,5 +972,292 @@
     ],
     "fuente": "github_all",
     "equipos_original": "Ottawa Senators vs Toronto Maple Leafs"
+  },
+  {
+    "hora_utc": "2026-12-23T16:00:00Z",
+    "logo": "img/default.png",
+    "liga": "Super Cup",
+    "equipos": "al-ahli jeddah vs al-nassr",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "FOX Deportes",
+        "url": "https://la18tv.su/vivo/canal.php?stream=foxdeportes",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "Fox Sports 2 USA",
+        "url": "https://la18tv.su/vivo/canal.php?stream=foxsports2_usa",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "FOX Deportes | Móvil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/foxdeportestv.html",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Al-Ahli Jeddah vs Al-Nassr"
+  },
+  {
+    "hora_utc": "2026-12-24T00:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "atlanta hawks vs detroit pistons",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 03",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba03",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Atlanta Hawks vs Detroit Pistons"
+  },
+  {
+    "hora_utc": "2026-12-24T00:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "orlando magic vs charlotte hornets",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 01",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba01",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Orlando Magic vs Charlotte Hornets"
+  },
+  {
+    "hora_utc": "2026-12-24T00:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "washington wizards vs cleveland cavaliers",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 02",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba02",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Washington Wizards vs Cleveland Cavaliers"
+  },
+  {
+    "hora_utc": "2026-12-24T00:30:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "boston celtics vs portland trail blazers",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 06",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba06",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Boston Celtics vs Portland Trail Blazers"
+  },
+  {
+    "hora_utc": "2026-12-24T00:30:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "brooklyn nets vs san antonio spurs",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 07",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba07",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Brooklyn Nets vs San Antonio Spurs"
+  },
+  {
+    "hora_utc": "2026-12-24T00:30:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "miami heat vs chicago bulls",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 04",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba04",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Miami Heat vs Chicago Bulls"
+  },
+  {
+    "hora_utc": "2026-12-24T00:30:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "new york knicks vs utah jazz",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 08",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba08",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "New York Knicks vs Utah Jazz"
+  },
+  {
+    "hora_utc": "2026-12-24T00:30:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "philadelphia 76ers vs houston rockets",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 05",
+        "url": "https://la18tv.su/vivo/canal.php?stream=nba05",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Philadelphia 76ers vs Houston Rockets"
+  },
+  {
+    "hora_utc": "2026-12-24T01:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "memphis grizzlies vs toronto raptors",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 11",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba11",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Memphis Grizzlies vs Toronto Raptors"
+  },
+  {
+    "hora_utc": "2026-12-24T01:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "new orleans pelicans vs oklahoma city thunder",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 10",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba10",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "New Orleans Pelicans vs Oklahoma City Thunder"
+  },
+  {
+    "hora_utc": "2026-12-24T01:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "milwaukee bucks vs minnesota timberwolves",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 09",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba09",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Milwaukee Bucks vs Minnesota Timberwolves"
+  },
+  {
+    "hora_utc": "2026-12-24T02:00:00Z",
+    "logo": "img/bo.png",
+    "liga": "Primera División",
+    "equipos": "ld alajuelense vs cs cartagines",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "FUTV",
+        "url": "https://la18tv.su/vivo/canal.php?stream=futv",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "LD Alajuelense vs CS Cartagines"
+  },
+  {
+    "hora_utc": "2026-12-24T02:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "phoenix suns vs indiana pacers",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 12",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba12",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Phoenix Suns vs Indiana Pacers"
+  },
+  {
+    "hora_utc": "2026-12-24T03:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "los angeles lakers vs denver nuggets",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 14",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba14",
+        "calidad": "HD"
+      },
+      {
+        "nombre": "ESPN4 MX",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn4mx",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Los Angeles Lakers vs Denver Nuggets"
+  },
+  {
+    "hora_utc": "2026-12-24T03:00:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "sacramento kings vs dallas mavericks",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 13",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba13",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "Sacramento Kings vs Dallas Mavericks"
+  },
+  {
+    "hora_utc": "2026-12-24T03:30:00Z",
+    "logo": "img/nba.png",
+    "liga": "NBA",
+    "equipos": "la clippers vs golden state warriors",
+    "status": "pronto",
+    "canales": [
+      {
+        "nombre": "NBA 15",
+        "url": "https://la18tv.su/vivo/canales.php?stream=nba15",
+        "calidad": "HD"
+      }
+    ],
+    "fuente": "pltvhd",
+    "equipos_original": "LA Clippers vs Golden State Warriors"
   }
 ]
