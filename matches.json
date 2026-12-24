@@ -915,81 +915,26 @@
     ]
   },
   {
-    "hora_utc": "2026-12-24T02:00:00Z",
-    "hora_fin_utc": "2026-12-24T04:20:00Z",
-    "liga": "Primera División",
-    "equipos": "cs cartagines vs ld alajuelense",
-    "logo": "img/bo.png",
-    "sport": "football",
+    "hora_utc": "2026-12-25T01:15:00Z",
+    "hora_fin_utc": "2026-12-25T04:30:00Z",
+    "liga": "NFL",
+    "equipos": "philadelphia eagles vs houston texans",
+    "logo": "img/nfl.png",
+    "sport": "nfl",
     "canales": [
       {
-        "nombre": "FUTV",
-        "url": "https://la18tv.su/vivo/canal.php?stream=futv",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-24T02:00:00Z",
-    "hora_fin_utc": "2026-12-24T05:15:00Z",
-    "liga": "NBA",
-    "equipos": "Indiana Pacers vs Phoenix Suns",
-    "logo": "img/nba.png",
-    "sport": "nba",
-    "canales": [
-      {
-        "nombre": "NBA 12",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba12",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-24T03:00:00Z",
-    "hora_fin_utc": "2026-12-24T06:15:00Z",
-    "liga": "NBA",
-    "equipos": "Denver Nuggets vs LA Lakers",
-    "logo": "img/nba.png",
-    "sport": "nba",
-    "canales": [
-      {
-        "nombre": "NBA 14",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba14",
+        "nombre": "ESPN5",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn5",
         "calidad": "HD"
       },
       {
-        "nombre": "ESPN4 MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn4mx",
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney1",
         "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-24T03:00:00Z",
-    "hora_fin_utc": "2026-12-24T06:15:00Z",
-    "liga": "NBA",
-    "equipos": "Dallas Mavericks vs Sacramento Kings",
-    "logo": "img/nba.png",
-    "sport": "nba",
-    "canales": [
+      },
       {
-        "nombre": "NBA 13",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba13",
-        "calidad": "HD"
-      }
-    ]
-  },
-  {
-    "hora_utc": "2026-12-24T03:30:00Z",
-    "hora_fin_utc": "2026-12-24T06:45:00Z",
-    "liga": "NBA",
-    "equipos": "Golden State Warriors vs LA Clippers",
-    "logo": "img/nba.png",
-    "sport": "nba",
-    "canales": [
-      {
-        "nombre": "NBA 15",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba15",
+        "nombre": "ESPN5 Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
         "calidad": "HD"
       }
     ]

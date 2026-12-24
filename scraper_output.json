@@ -974,88 +974,29 @@
     "equipos_original": "Ottawa Senators vs Toronto Maple Leafs"
   },
   {
-    "hora_utc": "2026-12-24T02:00:00Z",
-    "logo": "img/bo.png",
-    "liga": "Primera División",
-    "equipos": "ld alajuelense vs cs cartagines",
+    "hora_utc": "2026-12-25T01:15:00Z",
+    "logo": "img/nfl.png",
+    "liga": "NFL",
+    "equipos": "philadelphia eagles vs houston texans",
     "status": "pronto",
     "canales": [
       {
-        "nombre": "FUTV",
-        "url": "https://la18tv.su/vivo/canal.php?stream=futv",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "LD Alajuelense vs CS Cartagines"
-  },
-  {
-    "hora_utc": "2026-12-24T02:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "phoenix suns vs indiana pacers",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 12",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba12",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Phoenix Suns vs Indiana Pacers"
-  },
-  {
-    "hora_utc": "2026-12-24T03:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "los angeles lakers vs denver nuggets",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 14",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba14",
+        "nombre": "ESPN5",
+        "url": "https://la18tv.su/vivo/canal.php?stream=espn5",
         "calidad": "HD"
       },
       {
-        "nombre": "ESPN4 MX",
-        "url": "https://la18tv.su/vivo/canal.php?stream=espn4mx",
+        "nombre": "Disney+",
+        "url": "https://la18tv.su/vivo/canal.php?stream=disney1",
         "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "Los Angeles Lakers vs Denver Nuggets"
-  },
-  {
-    "hora_utc": "2026-12-24T03:00:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "sacramento kings vs dallas mavericks",
-    "status": "pronto",
-    "canales": [
+      },
       {
-        "nombre": "NBA 13",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba13",
+        "nombre": "ESPN5 Movil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html",
         "calidad": "HD"
       }
     ],
     "fuente": "pltvhd",
-    "equipos_original": "Sacramento Kings vs Dallas Mavericks"
-  },
-  {
-    "hora_utc": "2026-12-24T03:30:00Z",
-    "logo": "img/nba.png",
-    "liga": "NBA",
-    "equipos": "la clippers vs golden state warriors",
-    "status": "pronto",
-    "canales": [
-      {
-        "nombre": "NBA 15",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba15",
-        "calidad": "HD"
-      }
-    ],
-    "fuente": "pltvhd",
-    "equipos_original": "LA Clippers vs Golden State Warriors"
+    "equipos_original": "Philadelphia Eagles vs Houston Texans"
   }
 ]
